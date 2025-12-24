@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    color: white;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #000;
+}
+
+.logo {
+    width: 60px;
+}
+
+nav a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #00aaff;
+}
+/* BMW Neon Glow Image */
+.bmw-neon {
+    width: 600px;
+    display: block;
+    margin: 40px auto;
+    transition: 0.4s ease-in-out;
+    filter: drop-shadow(0 0 8px #00aaff)
+            drop-shadow(0 0 18px #0077ff);
+}
+
+/* Hover Effect */
+.bmw-neon:hover {
+    transform: scale(1.1) rotate(2deg);
+    filter: drop-shadow(0 0 15px #00aaff)
+            drop-shadow(0 0 35px #00ccff)
+            drop-shadow(0 0 60px #0077ff);
+}
+
+
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("images/car1.jpg") center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* MODELS */
+/* MODELS GRID */
+.models {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+    padding: 60px;
+    background: #000;
+}
+
+/* BMW CARD */
+.bmw-card {
+    background: #0e0e0e;
+    border-radius: 18px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    transition: 0.4s ease;
+    box-shadow: 0 0 12px rgba(0,170,255,0.2);
+}
+
+/* IMAGE */
+.bmw-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+/* TEXT */
+.bmw-card h2 {
+    margin: 15px 0 5px;
+}
+
+.bmw-card p {
+    color: #bbb;
+    font-size: 14px;
+}
+
+.bmw-card span {
+    display: block;
+    margin-top: 10px;
+    color: #00aaff;
+    font-weight: bold;
+}
+
+/* HOVER EFFECT */
+.bmw-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow:
+        0 0 20px #00aaff,
+        0 0 40px rgba(0,170,255,0.7);
+}
+
+/* IMAGE HOVER */
+.bmw-card:hover img {
+    transform: scale(1.08);
+    filter: brightness(1.2);
+}
+
+/* SPECIAL NEON FOR i SERIES */
+.i-series:hover {
+    box-shadow:
+        0 0 25px #00ccff,
+        0 0 60px #00ccff;
+}
+
+/* ABOUT */
+.about {
+    padding: 60px;
+    background: #111;
+    text-align: center;
+}
+
+/* CONTACT */
+.contact {
+    padding: 60px;
+    text-align: center;
+}
+
+.contact form {
+    max-width: 400px;
+    margin: auto;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+}
+
+.contact button {
+    width: 100%;
+    padding: 10px;
+    background: #00aaff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background: #0077cc;
+}
+
+/* FOOTER */
+footer {
+    background: #000;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.about h1 {
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+.tagline {
+    color: #00aaff;
+    margin: 15px 0 30px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+    color: #ccc;
+}
+
+/* TIMELINE */
+.timeline {
+    padding: 60px 20px;
+    background: #0d0d0d;
+}
+
+.timeline h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.event {
+    max-width: 600px;
+    margin: 20px auto;
+    padding-left: 20px;
+    border-left: 3px solid #00aaff;
+}
+
+.event span {
+    color: #00aaff;
+    font-weight: bold;
+}
+
+.event p {
+    margin-top: 5px;
+    color: #ccc;
+}
+
+
+
